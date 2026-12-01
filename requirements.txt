@@ -1,0 +1,4 @@
+mcp>=2.3,<3
+requests>=2.32
+uvicorn>=0.30
+starlette>=0.40
